@@ -1,9 +1,9 @@
 {
-  "version_code": 34,
-  "version_name": "2.23",
-  "notes": "• Trailer da Home com controles próprios: tocar mostra só som, play/pause e legendas\n• Preferência por trailers dublados e destaque renovado todo dia\n• Abertura mais rápida (sessão e cache em paralelo)",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.23/miranha.apk",
-  "apk_md5": "0700b490bf3435bb0af26391913e43f35afb3bf667bb1a1136455c8f75c6d2b0",
+  "version_code": 35,
+  "version_name": "2.24",
+  "notes": "• Tela inicial de acesso agora abre no cadastro, com opção bem visível “Já possui cadastro? Entrar”\n• Sinopses/elencos ampliados (TMDB/Wikipedia/Wikidata) e trailer na Home",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.24/miranha.apk",
+  "apk_md5": "a5a27aa4c111f542083bbc6716478278f01caa27e617d9db230ea12b6d2e0db3",
   "history": [
     {
       "version_code": 4,
@@ -159,6 +159,11 @@
       "version_code": 34,
       "version_name": "2.23",
       "notes": "• Trailer da Home com controles próprios: tocar mostra só som, play/pause e legendas\n• Preferência por trailers dublados e destaque renovado todo dia\n• Abertura mais rápida (sessão e cache em paralelo)"
+    },
+    {
+      "version_code": 35,
+      "version_name": "2.24",
+      "notes": "• Tela inicial de acesso agora abre no cadastro, com opção bem visível “Já possui cadastro? Entrar”\n• Sinopses/elencos ampliados (TMDB/Wikipedia/Wikidata) e trailer na Home"
     }
   ]
 }
