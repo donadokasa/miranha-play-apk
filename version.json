@@ -1,9 +1,9 @@
 {
-  "version_code": 45,
-  "version_name": "2.34",
-  "notes": "• Tela de login renovada: fundo cinematográfico com fileiras de capas e fim da informação de aparelho na tela\n• Menu de transmissão reorganizado (busca de TVs no topo)",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.34/miranha.apk",
-  "apk_md5": "677d39c529414abf7d4a4106982040a927f8d0b05f828018552bfebb8d1d2e8f",
+  "version_code": 46,
+  "version_name": "2.35",
+  "notes": "• Login melhorado: mostrar/ocultar senha, “Esqueci minha senha”, conferência do CPF ao digitar e medidor de força da senha\n• Formulário centralizado em telas grandes e rodapé com a versão do app",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.35/miranha.apk",
+  "apk_md5": "a6d01fe043b31064b9304d49dd9bea3e5bf98a5a5853db2bb82aba76e815b79b",
   "history": [
     {
       "version_code": 4,
@@ -214,6 +214,11 @@
       "version_code": 45,
       "version_name": "2.34",
       "notes": "• Tela de login renovada: fundo cinematográfico com fileiras de capas e fim da informação de aparelho na tela\n• Menu de transmissão reorganizado (busca de TVs no topo)"
+    },
+    {
+      "version_code": 46,
+      "version_name": "2.35",
+      "notes": "• Login melhorado: mostrar/ocultar senha, “Esqueci minha senha”, conferência do CPF ao digitar e medidor de força da senha\n• Formulário centralizado em telas grandes e rodapé com a versão do app"
     }
   ]
 }
