@@ -1,9 +1,9 @@
 {
-  "version_code": 33,
-  "version_name": "2.22",
-  "notes": "• Abertura mais rápida: sessão e lista em cache carregam ao mesmo tempo, sem esperas fixas\n• Pagamento e avatar reiniciam o app limpo ao concluir\n• Trailer embutido na Home e mais sinopses/elencos",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.22/miranha.apk",
-  "apk_md5": "61b044ddae871e64feab5b47c0aa20c8091cc6e9493e4c2182af64f66ea7a3ff",
+  "version_code": 34,
+  "version_name": "2.23",
+  "notes": "• Trailer da Home com controles próprios: tocar mostra só som, play/pause e legendas\n• Preferência por trailers dublados e destaque renovado todo dia\n• Abertura mais rápida (sessão e cache em paralelo)",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.23/miranha.apk",
+  "apk_md5": "0700b490bf3435bb0af26391913e43f35afb3bf667bb1a1136455c8f75c6d2b0",
   "history": [
     {
       "version_code": 4,
@@ -154,6 +154,11 @@
       "version_code": 33,
       "version_name": "2.22",
       "notes": "• Abertura mais rápida: sessão e lista em cache carregam ao mesmo tempo, sem esperas fixas\n• Pagamento e avatar reiniciam o app limpo ao concluir\n• Trailer embutido na Home e mais sinopses/elencos"
+    },
+    {
+      "version_code": 34,
+      "version_name": "2.23",
+      "notes": "• Trailer da Home com controles próprios: tocar mostra só som, play/pause e legendas\n• Preferência por trailers dublados e destaque renovado todo dia\n• Abertura mais rápida (sessão e cache em paralelo)"
     }
   ]
 }
