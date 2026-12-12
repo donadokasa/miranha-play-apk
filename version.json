@@ -1,9 +1,9 @@
 {
-  "version_code": 25,
-  "version_name": "2.14",
-  "notes": "• Atualização automática também pelo canal reserva (GitHub) quando o servidor principal não anuncia\n• Removidas as opções de servidor do app\n• QR Code do Pix corrigido",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.14/miranha.apk",
-  "apk_md5": "b537369799153c9cd64def73aaa6b2b2eb50abfba05db9fc8014092ee7c0f315",
+  "version_code": 26,
+  "version_name": "2.15",
+  "notes": "• Avatares prontos locais: escolha um avatar embutido no app para cada perfil (só neste aparelho)\n• Removida a foto de perfil da galeria/envio\n• Atualização automática também pelo canal reserva (GitHub)",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.15/miranha.apk",
+  "apk_md5": "5f6d110e7a6fee26c2465e242729ac9217a2133f5bb9565f7a18c6ddbd4ca643",
   "history": [
     {
       "version_code": 4,
@@ -114,6 +114,11 @@
       "version_code": 25,
       "version_name": "2.14",
       "notes": "• Atualização automática também pelo canal reserva (GitHub) quando o servidor principal não anuncia\n• Removidas as opções de servidor do app\n• QR Code do Pix corrigido"
+    },
+    {
+      "version_code": 26,
+      "version_name": "2.15",
+      "notes": "• Avatares prontos locais: escolha um avatar embutido no app para cada perfil (só neste aparelho)\n• Removida a foto de perfil da galeria/envio\n• Atualização automática também pelo canal reserva (GitHub)"
     }
   ]
 }
