@@ -1,9 +1,9 @@
 {
-  "version_code": 36,
-  "version_name": "2.25",
-  "notes": "• Compartilhar APK sempre atualizado: o app verifica a versão mais nova e baixa antes de enviar o arquivo\n• Tela inicial de acesso abre no cadastro, com “Já possui cadastro? Entrar” bem visível\n• Trailer embutido na Home e mais sinopses/elencos",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.25/miranha.apk",
-  "apk_md5": "6846720b105f5000f746887afcf28531c4f545033acdf268025bdbce9574188f",
+  "version_code": 37,
+  "version_name": "2.26",
+  "notes": "• Navegue por Universos na Home: Marvel, DC, Star Wars, Harry Potter e mais — toque e veja todos os filmes e séries da saga\n• Compartilhar APK sempre na versão mais recente\n• Trailer embutido na Home com controles próprios e preferência por dublados",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.26/miranha.apk",
+  "apk_md5": "4449aae2a1a90b9a90ca18bf5e3b13f43ae0a4b821bc9330ccd1ee85184101c1",
   "history": [
     {
       "version_code": 4,
@@ -169,6 +169,11 @@
       "version_code": 36,
       "version_name": "2.25",
       "notes": "• Compartilhar APK sempre atualizado: o app verifica a versão mais nova e baixa antes de enviar o arquivo\n• Tela inicial de acesso abre no cadastro, com “Já possui cadastro? Entrar” bem visível\n• Trailer embutido na Home e mais sinopses/elencos"
+    },
+    {
+      "version_code": 37,
+      "version_name": "2.26",
+      "notes": "• Navegue por Universos na Home: Marvel, DC, Star Wars, Harry Potter e mais — toque e veja todos os filmes e séries da saga\n• Compartilhar APK sempre na versão mais recente\n• Trailer embutido na Home com controles próprios e preferência por dublados"
     }
   ]
 }
