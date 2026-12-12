@@ -1,9 +1,9 @@
 {
-  "version_code": 40,
-  "version_name": "2.29",
-  "notes": "• Acesso: abre no cadastro, teclado some ao enviar e tela de carregamento sinaliza login/cadastro realizado\n• Universos com ordenação por lançamento (mais antigo primeiro), cronológica da saga ou A–Z\n• Histórico por perfil em Ajustes",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.29/miranha.apk",
-  "apk_md5": "4a4715132d7d28b7203dcbc174bf7b0c6c8b3fa4499f744255eb18b44746b356",
+  "version_code": 41,
+  "version_name": "2.30",
+  "notes": "• Primeiro acesso sem travar: progresso real do download da lista (%), etapas claras e skeleton de capas — um indicador só\n• Universos com ordenação por lançamento, cronológica ou A–Z\n• Histórico por perfil em Ajustes",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.30/miranha.apk",
+  "apk_md5": "452a4655c0e018460f5e3614894d00aa888bb52d6d2e9be4809c185935afbb8a",
   "history": [
     {
       "version_code": 4,
@@ -189,6 +189,11 @@
       "version_code": 40,
       "version_name": "2.29",
       "notes": "• Acesso: abre no cadastro, teclado some ao enviar e tela de carregamento sinaliza login/cadastro realizado\n• Universos com ordenação por lançamento (mais antigo primeiro), cronológica da saga ou A–Z\n• Histórico por perfil em Ajustes"
+    },
+    {
+      "version_code": 41,
+      "version_name": "2.30",
+      "notes": "• Primeiro acesso sem travar: progresso real do download da lista (%), etapas claras e skeleton de capas — um indicador só\n• Universos com ordenação por lançamento, cronológica ou A–Z\n• Histórico por perfil em Ajustes"
     }
   ]
 }
