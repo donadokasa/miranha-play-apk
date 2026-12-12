@@ -1,9 +1,9 @@
 {
-  "version_code": 42,
-  "version_name": "2.31",
-  "notes": "• Otimização profunda de desempenho: abertura e navegação mais rápidas, menos travamentos ao rolar e ao voltar de telas\n• Player salva o progresso com menos uso de disco/bateria e o pré-carregamento ocupa menos memória\n• Catálogo e capas otimizados (menos memória, carregamento mais leve)\n• Sem nenhuma mudança visual ou de recursos",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.31/miranha.apk",
-  "apk_md5": "929da8bcfec18d786ec3723503c1197bcb082527383f7dd51f1dd2807b11e150",
+  "version_code": 43,
+  "version_name": "2.32",
+  "notes": "• Espelhamento corrigido: com o Web Video Caster instalado, o filme abre direto nele; sem o app, abre a página na Play Store\n• Otimização profunda de desempenho (abertura, navegação, player e capas)",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.32/miranha.apk",
+  "apk_md5": "123b7dbf6c1d45e15ad1064ae9fdc17d84ec5fc247dd388ae777e6b8306a528c",
   "history": [
     {
       "version_code": 4,
@@ -199,6 +199,11 @@
       "version_code": 42,
       "version_name": "2.31",
       "notes": "• Otimização profunda de desempenho: abertura e navegação mais rápidas, menos travamentos ao rolar e ao voltar de telas\n• Player salva o progresso com menos uso de disco/bateria e o pré-carregamento ocupa menos memória\n• Catálogo e capas otimizados (menos memória, carregamento mais leve)\n• Sem nenhuma mudança visual ou de recursos"
+    },
+    {
+      "version_code": 43,
+      "version_name": "2.32",
+      "notes": "• Espelhamento corrigido: com o Web Video Caster instalado, o filme abre direto nele; sem o app, abre a página na Play Store\n• Otimização profunda de desempenho (abertura, navegação, player e capas)"
     }
   ]
 }
