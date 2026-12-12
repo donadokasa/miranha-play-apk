@@ -1,9 +1,9 @@
 {
-  "version_code": 46,
-  "version_name": "2.35",
-  "notes": "• Login melhorado: mostrar/ocultar senha, “Esqueci minha senha”, conferência do CPF ao digitar e medidor de força da senha\n• Formulário centralizado em telas grandes e rodapé com a versão do app",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.35/miranha.apk",
-  "apk_md5": "a6d01fe043b31064b9304d49dd9bea3e5bf98a5a5853db2bb82aba76e815b79b",
+  "version_code": 47,
+  "version_name": "2.36",
+  "notes": "• Fundo cinematográfico da tela de login também na tela de selecionar perfil\n• Login: mostrar/ocultar senha, “Esqueci minha senha”, CPF conferido ao digitar e força da senha",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.36/miranha.apk",
+  "apk_md5": "d9dc97d9b95bc8098320e2b77151c15ad82a22cd413bc38d568adb9bb5f286df",
   "history": [
     {
       "version_code": 4,
@@ -219,6 +219,11 @@
       "version_code": 46,
       "version_name": "2.35",
       "notes": "• Login melhorado: mostrar/ocultar senha, “Esqueci minha senha”, conferência do CPF ao digitar e medidor de força da senha\n• Formulário centralizado em telas grandes e rodapé com a versão do app"
+    },
+    {
+      "version_code": 47,
+      "version_name": "2.36",
+      "notes": "• Fundo cinematográfico da tela de login também na tela de selecionar perfil\n• Login: mostrar/ocultar senha, “Esqueci minha senha”, CPF conferido ao digitar e força da senha"
     }
   ]
 }
