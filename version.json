@@ -1,0 +1,119 @@
+{
+  "version_code": 25,
+  "version_name": "2.14",
+  "notes": "• Atualização automática também pelo canal reserva (GitHub) quando o servidor principal não anuncia\n• Removidas as opções de servidor do app\n• QR Code do Pix corrigido",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.14/miranha.apk",
+  "apk_md5": "b537369799153c9cd64def73aaa6b2b2eb50abfba05db9fc8014092ee7c0f315",
+  "history": [
+    {
+      "version_code": 4,
+      "version_name": "1.3",
+      "notes": "• Abertura muito mais rápida: a lista fica salva no aparelho e atualiza sozinha a cada 3 dias\n• Player redesenhado: controles mais limpos, áudio e legendas em um só botão\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 5,
+      "version_name": "1.4",
+      "notes": "• Capas salvas no aparelho para abrir instantâneo\n• Abertura mais rápida, com a lista salva\n• Player redesenhado, mais limpo e fácil de usar\n• Correções gerais"
+    },
+    {
+      "version_code": 6,
+      "version_name": "1.5",
+      "notes": "• Player redesenhado no estilo Netflix: controles limpos, gestos nas laterais e áudio/legendas em um só botão\n• Botão voltar discreto nas informações do título\n• Correções gerais"
+    },
+    {
+      "version_code": 7,
+      "version_name": "1.6",
+      "notes": "• Atualizações mais confiáveis: a nova versão só aparece para baixar quando está pronta\n• Correções gerais"
+    },
+    {
+      "version_code": 8,
+      "version_name": "1.7",
+      "notes": "• Capas leves e rápidas: baixa só o que está na tela, no tamanho certo do aparelho\n• Banner 'Em alta' maior, com capa bem visível e gesto de deslizar\n• Correções gerais"
+    },
+    {
+      "version_code": 9,
+      "version_name": "1.8",
+      "notes": "• Player refeito no estilo Netflix: barra fina, ícones menores e mais limpos\n• Pause central corrigido e botões ±10s redesenhados\n• Correções gerais"
+    },
+    {
+      "version_code": 10,
+      "version_name": "1.9",
+      "notes": "• Novos planos Pix: 1 semana R$ 5 • 1 mês R$ 15 • 5 meses R$ 50 • 1 ano R$ 100\n• Player redesenhado, mais limpo e estilo Netflix\n• Correções gerais"
+    },
+    {
+      "version_code": 11,
+      "version_name": "2.0",
+      "notes": "• Conteúdo reorganizado: séries e filmes em ordem alfabética nas abas e categorias\n• Gêneros das séries separados e em português (Drama, Crime, Comédia...), ordenados por relevância\n• Novos planos Pix: 1 semana R$ 5 • 1 mês R$ 15 • 5 meses R$ 50 • 1 ano R$ 100"
+    },
+    {
+      "version_code": 12,
+      "version_name": "2.1",
+      "notes": "• Foto de perfil com ajuste: arraste, dê zoom de pinça e gire antes de salvar (foto deitada corrigida automaticamente)\n• Avatares prontos para escolher nos perfis\n• Conteúdo reorganizado e gêneros separados/traduzidos"
+    },
+    {
+      "version_code": 13,
+      "version_name": "2.2",
+      "notes": "• Barra inferior mais limpa: saiu a aba Buscar\n• Lupa em cada página: Home busca tudo, Filmes só filmes e Séries só séries\n• Foto de perfil com ajuste/recorte e avatares prontos"
+    },
+    {
+      "version_code": 14,
+      "version_name": "2.3",
+      "notes": "• Seção Elenco nos filmes e séries, com foto e personagem\n• Toque em um ator/atriz: veja informações sobre ele(a) e todos os filmes/séries dele(a) no catálogo para assistir\n• Busca por página (Home/Filmes/Séries) e barra inferior sem Buscar"
+    },
+    {
+      "version_code": 15,
+      "version_name": "2.4",
+      "notes": "• Toque longo em um card adiciona o título à Minha Lista (menos na fileira Continuar assistindo, onde continua removendo do histórico)\n• Seção Elenco com página do ator/atriz e filmografia clicável"
+    },
+    {
+      "version_code": 16,
+      "version_name": "2.5",
+      "notes": "• PIN por perfil (opcional): cada perfil pode ter seu próprio PIN de 4 dígitos, pedido ao abrir o perfil — não trava mais o app inteiro\n• Perfil principal pode definir/remover o PIN dos perfis ao editar\n• Toque longo no card adiciona à Minha Lista"
+    },
+    {
+      "version_code": 17,
+      "version_name": "2.6",
+      "notes": "• Novo: Feedback nos Ajustes — envie sugestão/reclamação em um chat com o suporte e receba a resposta no app\n• PIN por perfil (opcional) e toque longo no card para Minha Lista"
+    },
+    {
+      "version_code": 18,
+      "version_name": "2.7",
+      "notes": "• Plano vencido? Na tela de pagamento, botão Falar com o suporte para enviar sua mensagem ao suporte pelo chat de feedback\n• Feedback nos Ajustes com resposta/resolução avisada no app"
+    },
+    {
+      "version_code": 19,
+      "version_name": "2.8",
+      "notes": "• notas de atualização acumuladas: ao pular versões, o app mostra o que mudou em cada uma desde a sua versão\n• Plano vencido? Fale com o suporte pela tela de pagamento"
+    },
+    {
+      "version_code": 20,
+      "version_name": "2.9",
+      "notes": "• Sinopses sempre em português: tradução automática com cache no aparelho\n• Título sem sinopse na fonte principal busca no Wikipedia — e a tela nunca fica vazia\n• Ao atualizar pulando versões, as notas vêm acumuladas desde a sua versão"
+    },
+    {
+      "version_code": 21,
+      "version_name": "2.10",
+      "notes": "• Ajustes mais limpos: removida a seção de informações sobre as capas\n• Sinopses sempre em português, com busca reserva no Wikipedia quando a fonte principal não traz\n• Ao atualizar pulando versões, as notas vêm acumuladas desde a sua versão"
+    },
+    {
+      "version_code": 22,
+      "version_name": "2.11",
+      "notes": "• Servidor novo na nuvem (Lovable Cloud): conexão mais estável — o app continua o mesmo\n• Correções gerais"
+    },
+    {
+      "version_code": 23,
+      "version_name": "2.12",
+      "notes": "• QR Code do Pix corrigido: a imagem volta a aparecer na tela de pagamento (antes só o copia-e-cola)\n• Player tenta outra cópia do mesmo filme automaticamente quando a fonte está morta\n• Servidor na nuvem (Lovable Cloud): conexão mais estável"
+    },
+    {
+      "version_code": 24,
+      "version_name": "2.13",
+      "notes": "• Removidas as opções de servidor do app: conexão fixa e automática, sem telas de configuração\n• QR Code do Pix corrigido e troca automática de fonte no player\n• Servidor na nuvem (Lovable Cloud)"
+    },
+    {
+      "version_code": 25,
+      "version_name": "2.14",
+      "notes": "• Atualização automática também pelo canal reserva (GitHub) quando o servidor principal não anuncia\n• Removidas as opções de servidor do app\n• QR Code do Pix corrigido"
+    }
+  ]
+}
