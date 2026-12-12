@@ -1,9 +1,9 @@
 {
-  "version_code": 39,
-  "version_name": "2.28",
-  "notes": "• Histórico por perfil: veja tudo que já assistiu (com continuar e remover), em Ajustes → Histórico\n• Continuar assistindo agora aparece acima do Top 10 na Home\n• Busca inteligente por título, ator, gênero e ano",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.28/miranha.apk",
-  "apk_md5": "5bf203fd870170e597f1c2e8c3f6e51d05e3c2b1fbb9397ad08c086f9229f300",
+  "version_code": 40,
+  "version_name": "2.29",
+  "notes": "• Acesso: abre no cadastro, teclado some ao enviar e tela de carregamento sinaliza login/cadastro realizado\n• Universos com ordenação por lançamento (mais antigo primeiro), cronológica da saga ou A–Z\n• Histórico por perfil em Ajustes",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.29/miranha.apk",
+  "apk_md5": "4a4715132d7d28b7203dcbc174bf7b0c6c8b3fa4499f744255eb18b44746b356",
   "history": [
     {
       "version_code": 4,
@@ -184,6 +184,11 @@
       "version_code": 39,
       "version_name": "2.28",
       "notes": "• Histórico por perfil: veja tudo que já assistiu (com continuar e remover), em Ajustes → Histórico\n• Continuar assistindo agora aparece acima do Top 10 na Home\n• Busca inteligente por título, ator, gênero e ano"
+    },
+    {
+      "version_code": 40,
+      "version_name": "2.29",
+      "notes": "• Acesso: abre no cadastro, teclado some ao enviar e tela de carregamento sinaliza login/cadastro realizado\n• Universos com ordenação por lançamento (mais antigo primeiro), cronológica da saga ou A–Z\n• Histórico por perfil em Ajustes"
     }
   ]
 }
