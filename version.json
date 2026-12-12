@@ -1,9 +1,9 @@
 {
-  "version_code": 49,
-  "version_name": "2.38",
-  "notes": "• Nova TV retrô na Home: sem YouTube — player de vídeo do próprio app com canais aleatórios dos anos 2000 (desenhos, novelas, programas, filmes e séries)\n• Botões de canal anterior/próximo, som liga/desliga e desligar; desligada, fica só o botão “Ligar TV”\n• Ao fim do programa, troca para o próximo canal automaticamente",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.38/miranha.apk",
-  "apk_md5": "2c4c70ec52515542c1902f0053a95808bec46e2c3f8e8ba202b9f4f656c842ff",
+  "version_code": 50,
+  "version_name": "2.39",
+  "notes": "• TV retrô: botões de canal/som/desligar agora ficam abaixo do player (não cobrem mais o vídeo)\n• Canais aleatórios dos anos 2000 com troca automática ao fim do programa",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.39/miranha.apk",
+  "apk_md5": "a4996e56dc171f94f2f0a343e2141740b0f275c117560927755cc0af126b104d",
   "history": [
     {
       "version_code": 4,
@@ -234,6 +234,11 @@
       "version_code": 49,
       "version_name": "2.38",
       "notes": "• Nova TV retrô na Home: sem YouTube — player de vídeo do próprio app com canais aleatórios dos anos 2000 (desenhos, novelas, programas, filmes e séries)\n• Botões de canal anterior/próximo, som liga/desliga e desligar; desligada, fica só o botão “Ligar TV”\n• Ao fim do programa, troca para o próximo canal automaticamente"
+    },
+    {
+      "version_code": 50,
+      "version_name": "2.39",
+      "notes": "• TV retrô: botões de canal/som/desligar agora ficam abaixo do player (não cobrem mais o vídeo)\n• Canais aleatórios dos anos 2000 com troca automática ao fim do programa"
     }
   ]
 }
