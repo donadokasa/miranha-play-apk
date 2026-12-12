@@ -1,9 +1,9 @@
 {
-  "version_code": 35,
-  "version_name": "2.24",
-  "notes": "• Tela inicial de acesso agora abre no cadastro, com opção bem visível “Já possui cadastro? Entrar”\n• Sinopses/elencos ampliados (TMDB/Wikipedia/Wikidata) e trailer na Home",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.24/miranha.apk",
-  "apk_md5": "a5a27aa4c111f542083bbc6716478278f01caa27e617d9db230ea12b6d2e0db3",
+  "version_code": 36,
+  "version_name": "2.25",
+  "notes": "• Compartilhar APK sempre atualizado: o app verifica a versão mais nova e baixa antes de enviar o arquivo\n• Tela inicial de acesso abre no cadastro, com “Já possui cadastro? Entrar” bem visível\n• Trailer embutido na Home e mais sinopses/elencos",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.25/miranha.apk",
+  "apk_md5": "6846720b105f5000f746887afcf28531c4f545033acdf268025bdbce9574188f",
   "history": [
     {
       "version_code": 4,
@@ -164,6 +164,11 @@
       "version_code": 35,
       "version_name": "2.24",
       "notes": "• Tela inicial de acesso agora abre no cadastro, com opção bem visível “Já possui cadastro? Entrar”\n• Sinopses/elencos ampliados (TMDB/Wikipedia/Wikidata) e trailer na Home"
+    },
+    {
+      "version_code": 36,
+      "version_name": "2.25",
+      "notes": "• Compartilhar APK sempre atualizado: o app verifica a versão mais nova e baixa antes de enviar o arquivo\n• Tela inicial de acesso abre no cadastro, com “Já possui cadastro? Entrar” bem visível\n• Trailer embutido na Home e mais sinopses/elencos"
     }
   ]
 }
