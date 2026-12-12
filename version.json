@@ -1,9 +1,9 @@
 {
-  "version_code": 32,
-  "version_name": "2.21",
-  "notes": "• Pagamento confirmado: aviso e reinicialização automática do app (sem travar ao voltar)\n• Troca de avatar reinicia o app limpo, sem congelar a tela\n• Ícone de compartilhar o APK corrigido na Home",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.21/miranha.apk",
-  "apk_md5": "66c33926fc23e7c3843d3eff6de4bc0758eb4606ba016a3c0e8ac545b812f722",
+  "version_code": 33,
+  "version_name": "2.22",
+  "notes": "• Abertura mais rápida: sessão e lista em cache carregam ao mesmo tempo, sem esperas fixas\n• Pagamento e avatar reiniciam o app limpo ao concluir\n• Trailer embutido na Home e mais sinopses/elencos",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.22/miranha.apk",
+  "apk_md5": "61b044ddae871e64feab5b47c0aa20c8091cc6e9493e4c2182af64f66ea7a3ff",
   "history": [
     {
       "version_code": 4,
@@ -149,6 +149,11 @@
       "version_code": 32,
       "version_name": "2.21",
       "notes": "• Pagamento confirmado: aviso e reinicialização automática do app (sem travar ao voltar)\n• Troca de avatar reinicia o app limpo, sem congelar a tela\n• Ícone de compartilhar o APK corrigido na Home"
+    },
+    {
+      "version_code": 33,
+      "version_name": "2.22",
+      "notes": "• Abertura mais rápida: sessão e lista em cache carregam ao mesmo tempo, sem esperas fixas\n• Pagamento e avatar reiniciam o app limpo ao concluir\n• Trailer embutido na Home e mais sinopses/elencos"
     }
   ]
 }
