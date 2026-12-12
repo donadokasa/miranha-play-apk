@@ -1,9 +1,9 @@
 {
-  "version_code": 29,
-  "version_name": "2.18",
-  "notes": "• Mais sinopses e elencos disponíveis: novas fontes gratuitas priorizadas, com títulos localizados em português\n• Elenco de filmes com foto/personagem (Wikidata/TMDB) e de séries pelo TVmaze\n• QR Code do Pix corrigido",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.18/miranha.apk",
-  "apk_md5": "4e65799fcf7f44e0f1b44025a845b2728f4ebd8de6b253081741fd584fcdaefd",
+  "version_code": 30,
+  "version_name": "2.19",
+  "notes": "• Home com trailer embutido no topo (sem o banner enorme): toque no título e assista ao filme\n• Mais sinopses/elencos: TMDB via servidor, Wikipedia PT/EN e Wikidata priorizados\n• Compartilhar APK pela Home e avatares locais por perfil",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.19/miranha.apk",
+  "apk_md5": "0eaeeec23b6c83f8ee7d0a4fbbc2ec2558608eb38a9a1e7a36f222f5093e1139",
   "history": [
     {
       "version_code": 4,
@@ -134,6 +134,11 @@
       "version_code": 29,
       "version_name": "2.18",
       "notes": "• Mais sinopses e elencos disponíveis: novas fontes gratuitas priorizadas, com títulos localizados em português\n• Elenco de filmes com foto/personagem (Wikidata/TMDB) e de séries pelo TVmaze\n• QR Code do Pix corrigido"
+    },
+    {
+      "version_code": 30,
+      "version_name": "2.19",
+      "notes": "• Home com trailer embutido no topo (sem o banner enorme): toque no título e assista ao filme\n• Mais sinopses/elencos: TMDB via servidor, Wikipedia PT/EN e Wikidata priorizados\n• Compartilhar APK pela Home e avatares locais por perfil"
     }
   ]
 }
