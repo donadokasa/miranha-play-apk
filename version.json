@@ -1,9 +1,9 @@
 {
-  "version_code": 31,
-  "version_name": "2.20",
-  "notes": "• Ícone de compartilhar o APK corrigido na Home\n• Trailer embutido no topo da Home; toque no título para assistir ao filme",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.20/miranha.apk",
-  "apk_md5": "c18c4afdfd5ed229572ff9384fc4f176768654b644142cdd20514e34f51be79f",
+  "version_code": 32,
+  "version_name": "2.21",
+  "notes": "• Pagamento confirmado: aviso e reinicialização automática do app (sem travar ao voltar)\n• Troca de avatar reinicia o app limpo, sem congelar a tela\n• Ícone de compartilhar o APK corrigido na Home",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.21/miranha.apk",
+  "apk_md5": "66c33926fc23e7c3843d3eff6de4bc0758eb4606ba016a3c0e8ac545b812f722",
   "history": [
     {
       "version_code": 4,
@@ -144,6 +144,11 @@
       "version_code": 31,
       "version_name": "2.20",
       "notes": "• Ícone de compartilhar o APK corrigido na Home\n• Trailer embutido no topo da Home; toque no título para assistir ao filme"
+    },
+    {
+      "version_code": 32,
+      "version_name": "2.21",
+      "notes": "• Pagamento confirmado: aviso e reinicialização automática do app (sem travar ao voltar)\n• Troca de avatar reinicia o app limpo, sem congelar a tela\n• Ícone de compartilhar o APK corrigido na Home"
     }
   ]
 }
