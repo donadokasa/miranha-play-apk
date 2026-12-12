@@ -1,9 +1,9 @@
 {
-  "version_code": 48,
-  "version_name": "2.37",
-  "notes": "• Borda branca nos avatares dos perfis (seleção de perfil, avatar da Home, Ajustes e escolha de avatar)\n• Fundo cinematográfico na tela de selecionar perfil",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.37/miranha.apk",
-  "apk_md5": "615c036d9276df2a55f69c85c6adbc20723d806c3a343e42ad30fc0da763ca6b",
+  "version_code": 49,
+  "version_name": "2.38",
+  "notes": "• Nova TV retrô na Home: sem YouTube — player de vídeo do próprio app com canais aleatórios dos anos 2000 (desenhos, novelas, programas, filmes e séries)\n• Botões de canal anterior/próximo, som liga/desliga e desligar; desligada, fica só o botão “Ligar TV”\n• Ao fim do programa, troca para o próximo canal automaticamente",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.38/miranha.apk",
+  "apk_md5": "2c4c70ec52515542c1902f0053a95808bec46e2c3f8e8ba202b9f4f656c842ff",
   "history": [
     {
       "version_code": 4,
@@ -229,6 +229,11 @@
       "version_code": 48,
       "version_name": "2.37",
       "notes": "• Borda branca nos avatares dos perfis (seleção de perfil, avatar da Home, Ajustes e escolha de avatar)\n• Fundo cinematográfico na tela de selecionar perfil"
+    },
+    {
+      "version_code": 49,
+      "version_name": "2.38",
+      "notes": "• Nova TV retrô na Home: sem YouTube — player de vídeo do próprio app com canais aleatórios dos anos 2000 (desenhos, novelas, programas, filmes e séries)\n• Botões de canal anterior/próximo, som liga/desliga e desligar; desligada, fica só o botão “Ligar TV”\n• Ao fim do programa, troca para o próximo canal automaticamente"
     }
   ]
 }
