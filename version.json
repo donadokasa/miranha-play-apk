@@ -1,9 +1,9 @@
 {
-  "version_code": 28,
-  "version_name": "2.17",
-  "notes": "• Elenco de filmes completo como nas séries: foto, nome e personagem clicáveis\n• Removido o botão Compartilhar da tela do título\n• Compartilhar APK pela Home e barra inferior só com Início, Filmes e Séries",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.17/miranha.apk",
-  "apk_md5": "bdbf2d546ba6610e2c6633294434ab3cdcd44773f23d483d9656469f3d03e93d",
+  "version_code": 29,
+  "version_name": "2.18",
+  "notes": "• Mais sinopses e elencos disponíveis: novas fontes gratuitas priorizadas, com títulos localizados em português\n• Elenco de filmes com foto/personagem (Wikidata/TMDB) e de séries pelo TVmaze\n• QR Code do Pix corrigido",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.18/miranha.apk",
+  "apk_md5": "4e65799fcf7f44e0f1b44025a845b2728f4ebd8de6b253081741fd584fcdaefd",
   "history": [
     {
       "version_code": 4,
@@ -129,6 +129,11 @@
       "version_code": 28,
       "version_name": "2.17",
       "notes": "• Elenco de filmes completo como nas séries: foto, nome e personagem clicáveis\n• Removido o botão Compartilhar da tela do título\n• Compartilhar APK pela Home e barra inferior só com Início, Filmes e Séries"
+    },
+    {
+      "version_code": 29,
+      "version_name": "2.18",
+      "notes": "• Mais sinopses e elencos disponíveis: novas fontes gratuitas priorizadas, com títulos localizados em português\n• Elenco de filmes com foto/personagem (Wikidata/TMDB) e de séries pelo TVmaze\n• QR Code do Pix corrigido"
     }
   ]
 }
