@@ -1,9 +1,9 @@
 {
-  "version_code": 43,
-  "version_name": "2.32",
-  "notes": "• Espelhamento corrigido: com o Web Video Caster instalado, o filme abre direto nele; sem o app, abre a página na Play Store\n• Otimização profunda de desempenho (abertura, navegação, player e capas)",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.32/miranha.apk",
-  "apk_md5": "123b7dbf6c1d45e15ad1064ae9fdc17d84ec5fc247dd388ae777e6b8306a528c",
+  "version_code": 44,
+  "version_name": "2.33",
+  "notes": "• Menu de transmissão reorganizado: busca de TVs no topo, com destaque; Web Video Caster abaixo (“A TV não apareceu? Use o Web Video Caster”)\n• Espelhamento via Web Video Caster a partir do link do filme",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.33/miranha.apk",
+  "apk_md5": "6e9a074a3d844c3e88dfcde26e50f155f8c229c065518cb425738e4992afd367",
   "history": [
     {
       "version_code": 4,
@@ -204,6 +204,11 @@
       "version_code": 43,
       "version_name": "2.32",
       "notes": "• Espelhamento corrigido: com o Web Video Caster instalado, o filme abre direto nele; sem o app, abre a página na Play Store\n• Otimização profunda de desempenho (abertura, navegação, player e capas)"
+    },
+    {
+      "version_code": 44,
+      "version_name": "2.33",
+      "notes": "• Menu de transmissão reorganizado: busca de TVs no topo, com destaque; Web Video Caster abaixo (“A TV não apareceu? Use o Web Video Caster”)\n• Espelhamento via Web Video Caster a partir do link do filme"
     }
   ]
 }
