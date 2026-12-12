@@ -1,9 +1,9 @@
 {
-  "version_code": 44,
-  "version_name": "2.33",
-  "notes": "• Menu de transmissão reorganizado: busca de TVs no topo, com destaque; Web Video Caster abaixo (“A TV não apareceu? Use o Web Video Caster”)\n• Espelhamento via Web Video Caster a partir do link do filme",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.33/miranha.apk",
-  "apk_md5": "6e9a074a3d844c3e88dfcde26e50f155f8c229c065518cb425738e4992afd367",
+  "version_code": 45,
+  "version_name": "2.34",
+  "notes": "• Tela de login renovada: fundo cinematográfico com fileiras de capas e fim da informação de aparelho na tela\n• Menu de transmissão reorganizado (busca de TVs no topo)",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.34/miranha.apk",
+  "apk_md5": "677d39c529414abf7d4a4106982040a927f8d0b05f828018552bfebb8d1d2e8f",
   "history": [
     {
       "version_code": 4,
@@ -209,6 +209,11 @@
       "version_code": 44,
       "version_name": "2.33",
       "notes": "• Menu de transmissão reorganizado: busca de TVs no topo, com destaque; Web Video Caster abaixo (“A TV não apareceu? Use o Web Video Caster”)\n• Espelhamento via Web Video Caster a partir do link do filme"
+    },
+    {
+      "version_code": 45,
+      "version_name": "2.34",
+      "notes": "• Tela de login renovada: fundo cinematográfico com fileiras de capas e fim da informação de aparelho na tela\n• Menu de transmissão reorganizado (busca de TVs no topo)"
     }
   ]
 }
