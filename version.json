@@ -1,9 +1,9 @@
 {
-  "version_code": 57,
-  "version_name": "2.46",
-  "notes": "• Ajustes › Segurança: alterar senha, sair de outros dispositivos e excluir conta (somente perfil principal)\n• Excluir conta com animação de explosão em fogo/partículas até a tela de login",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.46/miranha.apk",
-  "apk_md5": "383258d5ebc00849036e7620bbb2920f7cc08356e260f2f183c6ea778a1c6697",
+  "version_code": 58,
+  "version_name": "2.47",
+  "notes": "• Excluir conta: a explosão de chamas apaga a tela clara e revela a tela inicial (login/cadastro) por baixo\n• Segurança no perfil: alterar senha, sair de outros dispositivos e excluir conta",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.47/miranha.apk",
+  "apk_md5": "26e2c29e45dcaf19f5bb4748baabc06ca6af0a2a2d45f31eedf81f3c9318742c",
   "history": [
     {
       "version_code": 4,
@@ -274,6 +274,11 @@
       "version_code": 57,
       "version_name": "2.46",
       "notes": "• Ajustes › Segurança: alterar senha, sair de outros dispositivos e excluir conta (somente perfil principal)\n• Excluir conta com animação de explosão em fogo/partículas até a tela de login"
+    },
+    {
+      "version_code": 58,
+      "version_name": "2.47",
+      "notes": "• Excluir conta: a explosão de chamas apaga a tela clara e revela a tela inicial (login/cadastro) por baixo\n• Segurança no perfil: alterar senha, sair de outros dispositivos e excluir conta"
     }
   ]
 }
