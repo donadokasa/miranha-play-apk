@@ -1,9 +1,9 @@
 {
-  "version_code": 55,
-  "version_name": "2.44",
-  "notes": "• Nova barra inferior flutuante em formato de pílula, com animação ao trocar de aba\n• Download de atualização à prova de cache",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.44/miranha.apk",
-  "apk_md5": "bc20483314737702418a18887ecb7eac3f192fb4070a48148781fff7db3a30f8",
+  "version_code": 56,
+  "version_name": "2.45",
+  "notes": "• Barra inferior restaurada para o modelo anterior (a pílula flutuante apresentou cores alternando)\n• Demais melhorias mantidas (TV retrô, login, perfil em outro aparelho)",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.45/miranha.apk",
+  "apk_md5": "52a26404e523b169332b67a7d284d2da4c728971670c04c32a5a1342dee7f033",
   "history": [
     {
       "version_code": 4,
@@ -264,6 +264,11 @@
       "version_code": 55,
       "version_name": "2.44",
       "notes": "• Nova barra inferior flutuante em formato de pílula, com animação ao trocar de aba\n• Download de atualização à prova de cache"
+    },
+    {
+      "version_code": 56,
+      "version_name": "2.45",
+      "notes": "• Barra inferior restaurada para o modelo anterior (a pílula flutuante apresentou cores alternando)\n• Demais melhorias mantidas (TV retrô, login, perfil em outro aparelho)"
     }
   ]
 }
