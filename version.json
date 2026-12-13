@@ -1,9 +1,9 @@
 {
-  "version_code": 51,
-  "version_name": "2.40",
-  "notes": "• TV retrô agora só com desenhos, novelas e programas (sem filmes/séries aleatórios)\n• Novo botão de tela cheia na TV: abre o canal no player completo e, ao voltar, continua de onde parou",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.40/miranha.apk",
-  "apk_md5": "ec1bd7239ab6d1f67bbf4e63cc855cde143c6b1f23c22970a1d9204bf04e4e1b",
+  "version_code": 52,
+  "version_name": "2.41",
+  "notes": "• Mesmo perfil em dois aparelhos: o aparelho substituído volta para a tela de perfis (sem sair da conta), com aviso de que o perfil está em uso em outro aparelho\n• Entrar num perfil em uso em outro aparelho pede confirmação: encerra o outro aparelho",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.41/miranha.apk",
+  "apk_md5": "459bde09645e95dfb2604c648216c95eb3f4109658cf0195740eb84c446447cb",
   "history": [
     {
       "version_code": 4,
@@ -244,6 +244,11 @@
       "version_code": 51,
       "version_name": "2.40",
       "notes": "• TV retrô agora só com desenhos, novelas e programas (sem filmes/séries aleatórios)\n• Novo botão de tela cheia na TV: abre o canal no player completo e, ao voltar, continua de onde parou"
+    },
+    {
+      "version_code": 52,
+      "version_name": "2.41",
+      "notes": "• Mesmo perfil em dois aparelhos: o aparelho substituído volta para a tela de perfis (sem sair da conta), com aviso de que o perfil está em uso em outro aparelho\n• Entrar num perfil em uso em outro aparelho pede confirmação: encerra o outro aparelho"
     }
   ]
 }
