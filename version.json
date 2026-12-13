@@ -1,9 +1,9 @@
 {
-  "version_code": 53,
-  "version_name": "2.42",
-  "notes": "• Correção do download de atualização: o link de download nunca mais serve uma versão antiga em cache\n• TV retrô só com desenhos, novelas e programas, com botão de tela cheia",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.42/miranha.apk",
-  "apk_md5": "507a7a527883bcbb3eb2388c40564e9ce953c63ac333848a9eee504ea238dc1d",
+  "version_code": 54,
+  "version_name": "2.43",
+  "notes": "• Download de atualização reforçado: nunca mais serve versão antiga em cache\n• TV retrô só com desenhos, novelas e programas, com tela cheia",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.43/miranha.apk",
+  "apk_md5": "e8ba478e0796fcbfac019996638c1948396287fcc83f7ef9687ac300e37f4af2",
   "history": [
     {
       "version_code": 4,
@@ -254,6 +254,11 @@
       "version_code": 53,
       "version_name": "2.42",
       "notes": "• Correção do download de atualização: o link de download nunca mais serve uma versão antiga em cache\n• TV retrô só com desenhos, novelas e programas, com botão de tela cheia"
+    },
+    {
+      "version_code": 54,
+      "version_name": "2.43",
+      "notes": "• Download de atualização reforçado: nunca mais serve versão antiga em cache\n• TV retrô só com desenhos, novelas e programas, com tela cheia"
     }
   ]
 }
