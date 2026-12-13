@@ -1,9 +1,9 @@
 {
-  "version_code": 58,
-  "version_name": "2.47",
-  "notes": "• Excluir conta: a explosão de chamas apaga a tela clara e revela a tela inicial (login/cadastro) por baixo\n• Segurança no perfil: alterar senha, sair de outros dispositivos e excluir conta",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.47/miranha.apk",
-  "apk_md5": "26e2c29e45dcaf19f5bb4748baabc06ca6af0a2a2d45f31eedf81f3c9318742c",
+  "version_code": 59,
+  "version_name": "2.48",
+  "notes": "• Elenco: filmografia completa do ator/atriz mesmo em títulos que você ainda não abriu (busca no TMDB casada com o catálogo)\n• Excluir conta: chamas revelam a tela inicial por baixo",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.48/miranha.apk",
+  "apk_md5": "885ae68e7649adaa17c5eb4333d2b8c5cfaad08e9d4f2a14ea7126c138bfcc0d",
   "history": [
     {
       "version_code": 4,
@@ -279,6 +279,11 @@
       "version_code": 58,
       "version_name": "2.47",
       "notes": "• Excluir conta: a explosão de chamas apaga a tela clara e revela a tela inicial (login/cadastro) por baixo\n• Segurança no perfil: alterar senha, sair de outros dispositivos e excluir conta"
+    },
+    {
+      "version_code": 59,
+      "version_name": "2.48",
+      "notes": "• Elenco: filmografia completa do ator/atriz mesmo em títulos que você ainda não abriu (busca no TMDB casada com o catálogo)\n• Excluir conta: chamas revelam a tela inicial por baixo"
     }
   ]
 }
