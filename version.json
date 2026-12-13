@@ -1,9 +1,9 @@
 {
-  "version_code": 56,
-  "version_name": "2.45",
-  "notes": "• Barra inferior restaurada para o modelo anterior (a pílula flutuante apresentou cores alternando)\n• Demais melhorias mantidas (TV retrô, login, perfil em outro aparelho)",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.45/miranha.apk",
-  "apk_md5": "52a26404e523b169332b67a7d284d2da4c728971670c04c32a5a1342dee7f033",
+  "version_code": 57,
+  "version_name": "2.46",
+  "notes": "• Ajustes › Segurança: alterar senha, sair de outros dispositivos e excluir conta (somente perfil principal)\n• Excluir conta com animação de explosão em fogo/partículas até a tela de login",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.46/miranha.apk",
+  "apk_md5": "383258d5ebc00849036e7620bbb2920f7cc08356e260f2f183c6ea778a1c6697",
   "history": [
     {
       "version_code": 4,
@@ -269,6 +269,11 @@
       "version_code": 56,
       "version_name": "2.45",
       "notes": "• Barra inferior restaurada para o modelo anterior (a pílula flutuante apresentou cores alternando)\n• Demais melhorias mantidas (TV retrô, login, perfil em outro aparelho)"
+    },
+    {
+      "version_code": 57,
+      "version_name": "2.46",
+      "notes": "• Ajustes › Segurança: alterar senha, sair de outros dispositivos e excluir conta (somente perfil principal)\n• Excluir conta com animação de explosão em fogo/partículas até a tela de login"
     }
   ]
 }
