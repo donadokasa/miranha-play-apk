@@ -1,9 +1,9 @@
 {
-  "version_code": 59,
-  "version_name": "2.48",
-  "notes": "• Elenco: filmografia completa do ator/atriz mesmo em títulos que você ainda não abriu (busca no TMDB casada com o catálogo)\n• Excluir conta: chamas revelam a tela inicial por baixo",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.48/miranha.apk",
-  "apk_md5": "885ae68e7649adaa17c5eb4333d2b8c5cfaad08e9d4f2a14ea7126c138bfcc0d",
+  "version_code": 60,
+  "version_name": "2.49",
+  "notes": "• Elenco: filmografia casa também pelo título original, sem artigo inicial e pelo ano mais próximo — poucos títulos escapam agora",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.49/miranha.apk",
+  "apk_md5": "f9bf237e1cdf2489e97862279303f31bdc9060db7b6d5b870f4f438d6eb43b7b",
   "history": [
     {
       "version_code": 4,
@@ -284,6 +284,11 @@
       "version_code": 59,
       "version_name": "2.48",
       "notes": "• Elenco: filmografia completa do ator/atriz mesmo em títulos que você ainda não abriu (busca no TMDB casada com o catálogo)\n• Excluir conta: chamas revelam a tela inicial por baixo"
+    },
+    {
+      "version_code": 60,
+      "version_name": "2.49",
+      "notes": "• Elenco: filmografia casa também pelo título original, sem artigo inicial e pelo ano mais próximo — poucos títulos escapam agora"
     }
   ]
 }
