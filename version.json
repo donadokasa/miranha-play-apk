@@ -1,9 +1,9 @@
 {
-  "version_code": 61,
-  "version_name": "2.50",
-  "notes": "• Nova tela de login no tema do app (aranha, teia, card de teste grátis, campos com ícone)\n• Login inteligente: CPF novo abre o cadastro automaticamente",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.50/miranha.apk",
-  "apk_md5": "cf6a4992a854656b262ede48b8a8e0f74087367eea977233ba6cd4355b513598",
+  "version_code": 62,
+  "version_name": "2.51",
+  "notes": "• Senha com no mínimo 6 caracteres (cadastro e troca)\n• Nome de usuário único em todo o sistema, sem distinção de maiúsculas/minúsculas",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.51/miranha.apk",
+  "apk_md5": "3b1d2a98b1970e647b24dee935d4511993bb06c5c2860fed73c569633a107d97",
   "history": [
     {
       "version_code": 4,
@@ -294,6 +294,11 @@
       "version_code": 61,
       "version_name": "2.50",
       "notes": "• Nova tela de login no tema do app (aranha, teia, card de teste grátis, campos com ícone)\n• Login inteligente: CPF novo abre o cadastro automaticamente"
+    },
+    {
+      "version_code": 62,
+      "version_name": "2.51",
+      "notes": "• Senha com no mínimo 6 caracteres (cadastro e troca)\n• Nome de usuário único em todo o sistema, sem distinção de maiúsculas/minúsculas"
     }
   ]
 }
