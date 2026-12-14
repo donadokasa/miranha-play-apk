@@ -1,9 +1,9 @@
 {
-  "version_code": 60,
-  "version_name": "2.49",
-  "notes": "• Elenco: filmografia casa também pelo título original, sem artigo inicial e pelo ano mais próximo — poucos títulos escapam agora",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.49/miranha.apk",
-  "apk_md5": "f9bf237e1cdf2489e97862279303f31bdc9060db7b6d5b870f4f438d6eb43b7b",
+  "version_code": 61,
+  "version_name": "2.50",
+  "notes": "• Nova tela de login no tema do app (aranha, teia, card de teste grátis, campos com ícone)\n• Login inteligente: CPF novo abre o cadastro automaticamente",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.50/miranha.apk",
+  "apk_md5": "cf6a4992a854656b262ede48b8a8e0f74087367eea977233ba6cd4355b513598",
   "history": [
     {
       "version_code": 4,
@@ -289,6 +289,11 @@
       "version_code": 60,
       "version_name": "2.49",
       "notes": "• Elenco: filmografia casa também pelo título original, sem artigo inicial e pelo ano mais próximo — poucos títulos escapam agora"
+    },
+    {
+      "version_code": 61,
+      "version_name": "2.50",
+      "notes": "• Nova tela de login no tema do app (aranha, teia, card de teste grátis, campos com ícone)\n• Login inteligente: CPF novo abre o cadastro automaticamente"
     }
   ]
 }
