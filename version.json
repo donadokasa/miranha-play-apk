@@ -1,9 +1,9 @@
 {
-  "version_code": 65,
-  "version_name": "2.54",
+  "version_code": 66,
+  "version_name": "2.55",
   "notes": "Correção de bugs e melhorias",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.54/miranha.apk",
-  "apk_md5": "ef9f1d3101a00adea1355b53dae81061e67727029c73ad8c92fcf94cb243e5b9",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.55/miranha.apk",
+  "apk_md5": "efb49582bf55256a571a2d752d725924f70329907333c4029cffacd2d5a3adcd",
   "history": [
     {
       "version_code": 4,
@@ -313,6 +313,11 @@
     {
       "version_code": 65,
       "version_name": "2.54",
+      "notes": "Correção de bugs e melhorias"
+    },
+    {
+      "version_code": 66,
+      "version_name": "2.55",
       "notes": "Correção de bugs e melhorias"
     }
   ]
