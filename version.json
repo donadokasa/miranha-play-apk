@@ -1,9 +1,9 @@
 {
-  "version_code": 76,
-  "version_name": "2.65",
-  "notes": "• Playlists pessoais: segure num filme para adicionar a Assistir mais tarde ou às suas próprias listas (dá para criar e renomear)",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.65/miranha.apk",
-  "apk_md5": "bec254c2d33248344bbae4b83506ed10293909e2288c1bc40b798dd8d2364b25",
+  "version_code": 77,
+  "version_name": "2.66",
+  "notes": "• Catálogo sem duplicados: o mesmo filme em várias cópias agora aparece uma vez só (a versão mais longa, quando existe, fica com o selo Versão estendida)",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.66/miranha.apk",
+  "apk_md5": "7e898c37165af410c5b1a1c3205dc739a3ea22854a51716bd98edb88891dac9d",
   "history": [
     {
       "version_code": 4,
@@ -369,6 +369,11 @@
       "version_code": 76,
       "version_name": "2.65",
       "notes": "• Playlists pessoais: segure num filme para adicionar a Assistir mais tarde ou às suas próprias listas (dá para criar e renomear)"
+    },
+    {
+      "version_code": 77,
+      "version_name": "2.66",
+      "notes": "• Catálogo sem duplicados: o mesmo filme em várias cópias agora aparece uma vez só (a versão mais longa, quando existe, fica com o selo Versão estendida)"
     }
   ]
 }
