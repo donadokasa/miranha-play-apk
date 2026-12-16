@@ -1,9 +1,9 @@
 {
-  "version_code": 71,
-  "version_name": "2.60",
-  "notes": "Correção de bugs e melhorias",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.60/miranha.apk",
-  "apk_md5": "5a112fbe771948b33fc1638c7b6fb6be8786640e5cf10cf7010b42bcbf220566",
+  "version_code": 72,
+  "version_name": "2.61",
+  "notes": "• Títulos corrigidos: Quarteto Fantástico (2005, 2007 e 2015) e outras franquias numeradas agora mostram o ano e a sequência certa",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.61/miranha.apk",
+  "apk_md5": "04e3d7abaf4100c258b4f5be95bfb2c117071973e4179486223218cecba837d7",
   "history": [
     {
       "version_code": 4,
@@ -344,6 +344,11 @@
       "version_code": 71,
       "version_name": "2.60",
       "notes": "Correção de bugs e melhorias"
+    },
+    {
+      "version_code": 72,
+      "version_name": "2.61",
+      "notes": "• Títulos corrigidos: Quarteto Fantástico (2005, 2007 e 2015) e outras franquias numeradas agora mostram o ano e a sequência certa"
     }
   ]
 }
