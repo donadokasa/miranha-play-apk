@@ -1,9 +1,9 @@
 {
-  "version_code": 74,
-  "version_name": "2.63",
-  "notes": "• Filmografia do elenco completa: todos os títulos da pessoa que estão no catálogo aparecem na página dela\n• Catálogo limpo: a versão Cinema sai quando o filme já existe em outra versão\n• Versão estendida: a versão mais longa de um filme ganha o selo na capa",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.63/miranha.apk",
-  "apk_md5": "bd218fc6a66af411165ba81d8afe4ef3649eda950276d0e9334a5c38c0c4d6a1",
+  "version_code": 75,
+  "version_name": "2.64",
+  "notes": "• Continuar assistindo: segurar num filme agora o remove da fileira (antes só zerava a barra de progresso)",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.64/miranha.apk",
+  "apk_md5": "25fc5a76584ee2164e6a654dff528e3422edc867e277ecd0fb141bc2c1438549",
   "history": [
     {
       "version_code": 4,
@@ -359,6 +359,11 @@
       "version_code": 74,
       "version_name": "2.63",
       "notes": "• Filmografia do elenco completa: todos os títulos da pessoa que estão no catálogo aparecem na página dela\n• Catálogo limpo: a versão Cinema sai quando o filme já existe em outra versão\n• Versão estendida: a versão mais longa de um filme ganha o selo na capa"
+    },
+    {
+      "version_code": 75,
+      "version_name": "2.64",
+      "notes": "• Continuar assistindo: segurar num filme agora o remove da fileira (antes só zerava a barra de progresso)"
     }
   ]
 }
