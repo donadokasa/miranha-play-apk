@@ -1,9 +1,9 @@
 {
-  "version_code": 72,
-  "version_name": "2.61",
-  "notes": "• Títulos corrigidos: Quarteto Fantástico (2005, 2007 e 2015) e outras franquias numeradas agora mostram o ano e a sequência certa",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.61/miranha.apk",
-  "apk_md5": "04e3d7abaf4100c258b4f5be95bfb2c117071973e4179486223218cecba837d7",
+  "version_code": 73,
+  "version_name": "2.62",
+  "notes": "• Quarteto Fantástico corrigido: os três filmes agora aparecem com o ano e a sequência certos (2005, 2007 e 2015)",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.62/miranha.apk",
+  "apk_md5": "6299de1d4fc7fece39eb71904ab2ae59b1b07b336ab4e6f9e28ea21f6028124c",
   "history": [
     {
       "version_code": 4,
@@ -349,6 +349,11 @@
       "version_code": 72,
       "version_name": "2.61",
       "notes": "• Títulos corrigidos: Quarteto Fantástico (2005, 2007 e 2015) e outras franquias numeradas agora mostram o ano e a sequência certa"
+    },
+    {
+      "version_code": 73,
+      "version_name": "2.62",
+      "notes": "• Quarteto Fantástico corrigido: os três filmes agora aparecem com o ano e a sequência certos (2005, 2007 e 2015)"
     }
   ]
 }
