@@ -1,9 +1,9 @@
 {
-  "version_code": 75,
-  "version_name": "2.64",
-  "notes": "• Continuar assistindo: segurar num filme agora o remove da fileira (antes só zerava a barra de progresso)",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.64/miranha.apk",
-  "apk_md5": "25fc5a76584ee2164e6a654dff528e3422edc867e277ecd0fb141bc2c1438549",
+  "version_code": 76,
+  "version_name": "2.65",
+  "notes": "• Playlists pessoais: segure num filme para adicionar a Assistir mais tarde ou às suas próprias listas (dá para criar e renomear)",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.65/miranha.apk",
+  "apk_md5": "bec254c2d33248344bbae4b83506ed10293909e2288c1bc40b798dd8d2364b25",
   "history": [
     {
       "version_code": 4,
@@ -364,6 +364,11 @@
       "version_code": 75,
       "version_name": "2.64",
       "notes": "• Continuar assistindo: segurar num filme agora o remove da fileira (antes só zerava a barra de progresso)"
+    },
+    {
+      "version_code": 76,
+      "version_name": "2.65",
+      "notes": "• Playlists pessoais: segure num filme para adicionar a Assistir mais tarde ou às suas próprias listas (dá para criar e renomear)"
     }
   ]
 }
