@@ -1,9 +1,9 @@
 {
-  "version_code": 73,
-  "version_name": "2.62",
-  "notes": "• Quarteto Fantástico corrigido: os três filmes agora aparecem com o ano e a sequência certos (2005, 2007 e 2015)",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.62/miranha.apk",
-  "apk_md5": "6299de1d4fc7fece39eb71904ab2ae59b1b07b336ab4e6f9e28ea21f6028124c",
+  "version_code": 74,
+  "version_name": "2.63",
+  "notes": "• Filmografia do elenco completa: todos os títulos da pessoa que estão no catálogo aparecem na página dela\n• Catálogo limpo: a versão Cinema sai quando o filme já existe em outra versão\n• Versão estendida: a versão mais longa de um filme ganha o selo na capa",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.63/miranha.apk",
+  "apk_md5": "bd218fc6a66af411165ba81d8afe4ef3649eda950276d0e9334a5c38c0c4d6a1",
   "history": [
     {
       "version_code": 4,
@@ -354,6 +354,11 @@
       "version_code": 73,
       "version_name": "2.62",
       "notes": "• Quarteto Fantástico corrigido: os três filmes agora aparecem com o ano e a sequência certos (2005, 2007 e 2015)"
+    },
+    {
+      "version_code": 74,
+      "version_name": "2.63",
+      "notes": "• Filmografia do elenco completa: todos os títulos da pessoa que estão no catálogo aparecem na página dela\n• Catálogo limpo: a versão Cinema sai quando o filme já existe em outra versão\n• Versão estendida: a versão mais longa de um filme ganha o selo na capa"
     }
   ]
 }
