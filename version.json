@@ -1,9 +1,9 @@
 {
-  "version_code": 79,
-  "version_name": "2.68",
-  "notes": "• Abertura e navegação mais rápidas: lista, histórico e continuar assistindo otimizados\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.68/miranha.apk",
-  "apk_md5": "4940d1d4cd86ee0638b60160d2f57d95ed723bb090a28e07df653451d7c0b2a7",
+  "version_code": 80,
+  "version_name": "2.69",
+  "notes": "• Continuar assistindo e histórico agora sincronizam entre aparelhos\n• Abertura e navegação mais rápidas\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.69/miranha.apk",
+  "apk_md5": "3f4fdb84084e35e7ccf46c043130f5a40a0e92c613310ce2052cb1f58393edf1",
   "history": [
     {
       "version_code": 4,
@@ -384,6 +384,11 @@
       "version_code": 79,
       "version_name": "2.68",
       "notes": "• Abertura e navegação mais rápidas: lista, histórico e continuar assistindo otimizados\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 80,
+      "version_name": "2.69",
+      "notes": "• Continuar assistindo e histórico agora sincronizam entre aparelhos\n• Abertura e navegação mais rápidas\n• Correções e melhorias gerais"
     }
   ]
 }
