@@ -1,9 +1,9 @@
 {
-  "version_code": 82,
-  "version_name": "2.71",
-  "notes": "• Abertura mais rápida e rolagem mais fluida, usando menos memória do aparelho\n• Continuar assistindo e histórico sincronizam entre aparelhos\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.71/miranha.apk",
-  "apk_md5": "a7bf3586d55e63d1915557d37ff6089fbfc98a5b7b4e7b574235f95cf9c168db",
+  "version_code": 83,
+  "version_name": "2.72",
+  "notes": "• Abertura mais rápida e rolagem mais fluida, usando menos memória do aparelho\n• Continuar assistindo e histórico sincronizam entre aparelhos\n• Tela de perfil e barra inferior redesenhadas\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.72/miranha.apk",
+  "apk_md5": "7622c827591363f816ca9244a392be9027e30a89f4049ca900b68eddcb78b51c",
   "history": [
     {
       "version_code": 4,
@@ -391,9 +391,9 @@
       "notes": "• Continuar assistindo e histórico agora sincronizam entre aparelhos\n• Abertura e navegação mais rápidas\n• Correções e melhorias gerais"
     },
     {
-      "version_code": 82,
-      "version_name": "2.71",
-      "notes": "• Abertura mais rápida e rolagem mais fluida, usando menos memória do aparelho\n• Continuar assistindo e histórico sincronizam entre aparelhos\n• Correções e melhorias gerais"
+      "version_code": 83,
+      "version_name": "2.72",
+      "notes": "• Abertura mais rápida e rolagem mais fluida, usando menos memória do aparelho\n• Continuar assistindo e histórico sincronizam entre aparelhos\n• Tela de perfil e barra inferior redesenhadas\n• Correções e melhorias gerais"
     }
   ]
 }
