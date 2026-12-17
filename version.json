@@ -1,9 +1,9 @@
 {
-  "version_code": 77,
-  "version_name": "2.66",
-  "notes": "• Catálogo sem duplicados: o mesmo filme em várias cópias agora aparece uma vez só (a versão mais longa, quando existe, fica com o selo Versão estendida)",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.66/miranha.apk",
-  "apk_md5": "7e898c37165af410c5b1a1c3205dc739a3ea22854a51716bd98edb88891dac9d",
+  "version_code": 78,
+  "version_name": "2.67",
+  "notes": "• Abertura mais rápida: a lista salva no aparelho é conferida com uma checagem leve e só baixa de novo quando muda de verdade\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.67/miranha.apk",
+  "apk_md5": "b24cb605bb1d84c39e44acfe57c8d7386d748a1755ade7f4f76598c10af323c6",
   "history": [
     {
       "version_code": 4,
@@ -374,6 +374,11 @@
       "version_code": 77,
       "version_name": "2.66",
       "notes": "• Catálogo sem duplicados: o mesmo filme em várias cópias agora aparece uma vez só (a versão mais longa, quando existe, fica com o selo Versão estendida)"
+    },
+    {
+      "version_code": 78,
+      "version_name": "2.67",
+      "notes": "• Abertura mais rápida: a lista salva no aparelho é conferida com uma checagem leve e só baixa de novo quando muda de verdade\n• Correções e melhorias gerais"
     }
   ]
 }
