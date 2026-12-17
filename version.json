@@ -1,9 +1,9 @@
 {
-  "version_code": 85,
-  "version_name": "2.74",
-  "notes": "• Abertura mais rápida e rolagem mais fluida, usando menos memória do aparelho\n• Continuar assistindo e histórico sincronizam entre aparelhos\n• Catálogo verifica novidades a cada abertura (sem baixar à toa)\n• Tela de perfil redesenhada, com atalho para gerenciar perfis\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.74/miranha.apk",
-  "apk_md5": "12a25951556707af6565e3fcad9e7ec9ebbe228b2ee084c09f26e6975b23adff",
+  "version_code": 86,
+  "version_name": "2.75",
+  "notes": "• Abertura mais rápida e rolagem mais fluida, usando menos memória do aparelho\n• Continuar assistindo e histórico sincronizam entre aparelhos\n• Catálogo verifica novidades a cada abertura — botão Atualizar catálogo no Perfil\n• Tela de perfil redesenhada, com atalho para gerenciar perfis\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.75/miranha.apk",
+  "apk_md5": "f52a05e7c484256d3682e307cafb8be8ba5785ffe62a7c2c1baaee959246cc5f",
   "history": [
     {
       "version_code": 4,
@@ -399,6 +399,11 @@
       "version_code": 85,
       "version_name": "2.74",
       "notes": "• Abertura mais rápida e rolagem mais fluida, usando menos memória do aparelho\n• Continuar assistindo e histórico sincronizam entre aparelhos\n• Catálogo verifica novidades a cada abertura (sem baixar à toa)\n• Tela de perfil redesenhada, com atalho para gerenciar perfis\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 86,
+      "version_name": "2.75",
+      "notes": "• Abertura mais rápida e rolagem mais fluida, usando menos memória do aparelho\n• Continuar assistindo e histórico sincronizam entre aparelhos\n• Catálogo verifica novidades a cada abertura — botão Atualizar catálogo no Perfil\n• Tela de perfil redesenhada, com atalho para gerenciar perfis\n• Correções e melhorias gerais"
     }
   ]
 }
