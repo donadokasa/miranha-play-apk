@@ -1,9 +1,9 @@
 {
-  "version_code": 91,
-  "version_name": "2.80",
-  "notes": "• Abertura mais rápida e rolagem mais fluida, usando menos memória do aparelho\n• Continuar assistindo e histórico sincronizam entre aparelhos\n• Catálogo verifica novidades a cada abertura — botão Atualizar catálogo no Perfil\n• Tela de perfil redesenhada, com atalho para gerenciar perfis\n• Cronologia dos Universos corrigida (X-Men e demais franquias)\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.80/miranha.apk",
-  "apk_md5": "1876fef3793eb020a982ac8990dd3a8cce5cd5d3008644f5de3c1a264858b1c6",
+  "version_code": 92,
+  "version_name": "2.81",
+  "notes": "• Novo: Buscar com IA — descreva o que quer assistir (ex.: terror brasileiro dos anos 90)\n• A busca tradicional continua igual: rápida, por título, ator, gênero e ano\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.81/miranha.apk",
+  "apk_md5": "943c3aa3b60afb3c642d5ca032fa1dea7b98da1d9c60798dd339e3805a9ab540",
   "history": [
     {
       "version_code": 4,
@@ -424,6 +424,11 @@
       "version_code": 91,
       "version_name": "2.80",
       "notes": "• Abertura mais rápida e rolagem mais fluida, usando menos memória do aparelho\n• Continuar assistindo e histórico sincronizam entre aparelhos\n• Catálogo verifica novidades a cada abertura — botão Atualizar catálogo no Perfil\n• Tela de perfil redesenhada, com atalho para gerenciar perfis\n• Cronologia dos Universos corrigida (X-Men e demais franquias)\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 92,
+      "version_name": "2.81",
+      "notes": "• Novo: Buscar com IA — descreva o que quer assistir (ex.: terror brasileiro dos anos 90)\n• A busca tradicional continua igual: rápida, por título, ator, gênero e ano\n• Correções e melhorias gerais"
     }
   ]
 }
