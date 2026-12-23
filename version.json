@@ -1,9 +1,9 @@
 {
-  "version_code": 95,
-  "version_name": "2.84",
-  "notes": "• Correção: todos os episódios das séries aparecem para escolher em cada temporada\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.84/miranha.apk",
-  "apk_md5": "895ee104e305c0ce5d39e3d8a763abb0593680c955ffd3b60b469c09706e0be7",
+  "version_code": 96,
+  "version_name": "2.85",
+  "notes": "• Novo: pesquisas recentes na busca (histórico por perfil, com limpar)\n• Novo: fileira Para você na tela inicial e episódios novos detectados\n• Busca por voz, botão Surpreenda-me e tempo restante no Continuar assistindo\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.85/miranha.apk",
+  "apk_md5": "8f5a1ccc6409db8833c96e2e52f7d6300137db39e57e5ebd44664161bcccc465",
   "history": [
     {
       "version_code": 4,
@@ -444,8 +444,13 @@
       "version_code": 95,
       "version_name": "2.84",
       "notes": "• Correção: todos os episódios das séries aparecem para escolher em cada temporada\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 96,
+      "version_name": "2.85",
+      "notes": "• Novo: pesquisas recentes na busca (histórico por perfil, com limpar)\n• Novo: fileira Para você na tela inicial e episódios novos detectados\n• Busca por voz, botão Surpreenda-me e tempo restante no Continuar assistindo\n• Correções e melhorias gerais"
     }
   ],
-  "apk_sha256": "895ee104e305c0ce5d39e3d8a763abb0593680c955ffd3b60b469c09706e0be7",
-  "size_bytes": 2891303
+  "apk_sha256": "8f5a1ccc6409db8833c96e2e52f7d6300137db39e57e5ebd44664161bcccc465",
+  "size_bytes": 2894151
 }
