@@ -1,9 +1,9 @@
 {
-  "version_code": 94,
-  "version_name": "2.83",
-  "notes": "• Correção: filmes que redirecionam de servidor HTTP para HTTPS (como Vingadores: Doutor Destino) agora tocam normalmente\n• Saga Marvel reorganizada na ordem cronológica correta da história — dos anos 40 até hoje, com os filmes dos X-Men no seu ano certo\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.83/miranha.apk",
-  "apk_md5": "6b8b1eb3d63d76cc46d1ed93fddca2fb9e8c91ec5ab560ba775b6d4ee5668ed4",
+  "version_code": 95,
+  "version_name": "2.84",
+  "notes": "• Correção: todos os episódios das séries aparecem para escolher em cada temporada\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.84/miranha.apk",
+  "apk_md5": "895ee104e305c0ce5d39e3d8a763abb0593680c955ffd3b60b469c09706e0be7",
   "history": [
     {
       "version_code": 4,
@@ -439,6 +439,13 @@
       "version_code": 94,
       "version_name": "2.83",
       "notes": "• Correção: filmes que redirecionam de servidor HTTP para HTTPS (como Vingadores: Doutor Destino) agora tocam normalmente\n• Saga Marvel reorganizada na ordem cronológica correta da história — dos anos 40 até hoje, com os filmes dos X-Men no seu ano certo\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 95,
+      "version_name": "2.84",
+      "notes": "• Correção: todos os episódios das séries aparecem para escolher em cada temporada\n• Correções e melhorias gerais"
     }
-  ]
+  ],
+  "apk_sha256": "895ee104e305c0ce5d39e3d8a763abb0593680c955ffd3b60b469c09706e0be7",
+  "size_bytes": 2891303
 }
