@@ -452,5 +452,11 @@
     }
   ],
   "apk_sha256": "8f5a1ccc6409db8833c96e2e52f7d6300137db39e57e5ebd44664161bcccc465",
-  "size_bytes": 2894151
+  "size_bytes": 2894151,
+  "tv_version_code": 96,
+  "tv_version_name": "2.85-TV",
+  "tv_notes": "• Novo: pesquisas recentes na busca (histórico por perfil, com limpar)\n• Novo: fileira Para você na tela inicial e episódios novos detectados\n• Busca por voz, botão Surpreenda-me e tempo restante no Continuar assistindo\n• Atualização automática dentro do app (este canal)\n• Correções e melhorias gerais",
+  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.85/miranha-tv.apk",
+  "tv_apk_sha256": "6e00d9654646240cec61c650e0bcddd1e704453f96e6549f5fea4cd8439897dd",
+  "tv_size_bytes": 2901991
 }
