@@ -1,9 +1,9 @@
 {
-  "version_code": 96,
-  "version_name": "2.85",
-  "notes": "• Novo: pesquisas recentes na busca (histórico por perfil, com limpar)\n• Novo: fileira Para você na tela inicial e episódios novos detectados\n• Busca por voz, botão Surpreenda-me e tempo restante no Continuar assistindo\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.85/miranha.apk",
-  "apk_md5": "8f5a1ccc6409db8833c96e2e52f7d6300137db39e57e5ebd44664161bcccc465",
+  "version_code": 97,
+  "version_name": "2.86",
+  "notes": "• Correção: filmes e séries sempre abrem em Ajustar à tela (sem corte nem zoom), no celular e na TV\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.86/miranha.apk",
+  "apk_md5": "ddc16d3d3a4864be9e689334b53eca9d41ef04fd7abbb3be8f9b526668141d5a",
   "history": [
     {
       "version_code": 4,
@@ -449,14 +449,19 @@
       "version_code": 96,
       "version_name": "2.85",
       "notes": "• Novo: pesquisas recentes na busca (histórico por perfil, com limpar)\n• Novo: fileira Para você na tela inicial e episódios novos detectados\n• Busca por voz, botão Surpreenda-me e tempo restante no Continuar assistindo\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 97,
+      "version_name": "2.86",
+      "notes": "• Correção: filmes e séries sempre abrem em Ajustar à tela (sem corte nem zoom), no celular e na TV\n• Correções e melhorias gerais"
     }
   ],
-  "apk_sha256": "8f5a1ccc6409db8833c96e2e52f7d6300137db39e57e5ebd44664161bcccc465",
-  "size_bytes": 2894151,
-  "tv_version_code": 96,
-  "tv_version_name": "2.85-TV",
-  "tv_notes": "• Novo: pesquisas recentes na busca (histórico por perfil, com limpar)\n• Novo: fileira Para você na tela inicial e episódios novos detectados\n• Busca por voz, botão Surpreenda-me e tempo restante no Continuar assistindo\n• Atualização automática dentro do app (este canal)\n• Correções e melhorias gerais",
-  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.85/miranha-tv.apk",
-  "tv_apk_sha256": "6e00d9654646240cec61c650e0bcddd1e704453f96e6549f5fea4cd8439897dd",
-  "tv_size_bytes": 2901991
+  "apk_sha256": "ddc16d3d3a4864be9e689334b53eca9d41ef04fd7abbb3be8f9b526668141d5a",
+  "size_bytes": 2894223,
+  "tv_version_code": 97,
+  "tv_version_name": "2.86-TV",
+  "tv_notes": "• Correção: filmes e séries sempre abrem em Ajustar à tela (sem corte nem zoom), no celular e na TV\n• Correções e melhorias gerais",
+  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.86/miranha-tv.apk",
+  "tv_apk_sha256": "729d583d876c12c5026a77101e9ed808a0b5d94e1a69ae5ba6d95aa57892b267",
+  "tv_size_bytes": 2902095
 }
