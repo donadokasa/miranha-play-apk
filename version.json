@@ -1,9 +1,9 @@
 {
-  "version_code": 99,
-  "version_name": "2.88",
-  "notes": "• Otimização profunda na TV e no celular: busca, listas e retorno de telas mais rápidos e sem travamentos\n• Splash e login mostram o número da versão (na TV: 2.88-TV)\n• Correções de sessão, listas e desempenho\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.88/miranha.apk",
-  "apk_md5": "68a6254de07bbbab8898133627f5e26b3ce9a3cfd168926a428ce864e5d047f2",
+  "version_code": 100,
+  "version_name": "2.89",
+  "notes": "• Correção: o app da TV não fecha mais ao abrir na tela inicial\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.89/miranha.apk",
+  "apk_md5": "1dc33cd3f0dca83c8f3c87da7e2e6e767dfa283c60b5e49393575657a1c36494",
   "history": [
     {
       "version_code": 4,
@@ -464,14 +464,19 @@
       "version_code": 99,
       "version_name": "2.88",
       "notes": "• Otimização profunda na TV e no celular: busca, listas e retorno de telas mais rápidos e sem travamentos\n• Splash e login mostram o número da versão (na TV: 2.88-TV)\n• Correções de sessão, listas e desempenho\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 100,
+      "version_name": "2.89",
+      "notes": "• Correção: o app da TV não fecha mais ao abrir na tela inicial\n• Correções e melhorias gerais"
     }
   ],
-  "apk_sha256": "68a6254de07bbbab8898133627f5e26b3ce9a3cfd168926a428ce864e5d047f2",
-  "size_bytes": 2905087,
-  "tv_version_code": 99,
-  "tv_version_name": "2.88-TV",
-  "tv_notes": "• Otimização profunda na TV e no celular: busca, listas e retorno de telas mais rápidos e sem travamentos\n• Splash e login mostram o número da versão (na TV: 2.88-TV)\n• Correções de sessão, listas e desempenho\n• Correções e melhorias gerais",
-  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.88/miranha-tv.apk",
-  "tv_apk_sha256": "e3b242d2ac9d74bbc0fbceb23e87775871b1f381020191c71ceecaa483a862ac",
-  "tv_size_bytes": 2913783
+  "apk_sha256": "1dc33cd3f0dca83c8f3c87da7e2e6e767dfa283c60b5e49393575657a1c36494",
+  "size_bytes": 2905383,
+  "tv_version_code": 100,
+  "tv_version_name": "2.89-TV",
+  "tv_notes": "• Correção: o app da TV não fecha mais ao abrir na tela inicial\n• Correções e melhorias gerais",
+  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.89/miranha-tv.apk",
+  "tv_apk_sha256": "567a83614854f5c2c150dc56e5708eab1306ab2ec570fdc3eb3ce440f9ba9470",
+  "tv_size_bytes": 2914175
 }
