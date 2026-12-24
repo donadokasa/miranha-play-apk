@@ -1,9 +1,9 @@
 {
-  "version_code": 97,
-  "version_name": "2.86",
-  "notes": "• Correção: filmes e séries sempre abrem em Ajustar à tela (sem corte nem zoom), no celular e na TV\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.86/miranha.apk",
-  "apk_md5": "ddc16d3d3a4864be9e689334b53eca9d41ef04fd7abbb3be8f9b526668141d5a",
+  "version_code": 98,
+  "version_name": "2.87",
+  "notes": "• Primeira abertura sem erros de tempo esgotado na TV (carrega com calma e mostra o progresso)\n• Cadastro e login por controle mais fáceis (foco em todos os botões, senha sem falso aviso)\n• Correções de sessão, listas e desempenho no celular e na TV\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.87/miranha.apk",
+  "apk_md5": "68b0f472b1e6a3c17231caf1884606a968e32bff4e96a1aa00d39123d3b34114",
   "history": [
     {
       "version_code": 4,
@@ -454,14 +454,19 @@
       "version_code": 97,
       "version_name": "2.86",
       "notes": "• Correção: filmes e séries sempre abrem em Ajustar à tela (sem corte nem zoom), no celular e na TV\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 98,
+      "version_name": "2.87",
+      "notes": "• Primeira abertura sem erros de tempo esgotado na TV (carrega com calma e mostra o progresso)\n• Cadastro e login por controle mais fáceis (foco em todos os botões, senha sem falso aviso)\n• Correções de sessão, listas e desempenho no celular e na TV\n• Correções e melhorias gerais"
     }
   ],
-  "apk_sha256": "ddc16d3d3a4864be9e689334b53eca9d41ef04fd7abbb3be8f9b526668141d5a",
-  "size_bytes": 2894223,
-  "tv_version_code": 97,
-  "tv_version_name": "2.86-TV",
-  "tv_notes": "• Correção: filmes e séries sempre abrem em Ajustar à tela (sem corte nem zoom), no celular e na TV\n• Correções e melhorias gerais",
-  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.86/miranha-tv.apk",
-  "tv_apk_sha256": "729d583d876c12c5026a77101e9ed808a0b5d94e1a69ae5ba6d95aa57892b267",
-  "tv_size_bytes": 2902095
+  "apk_sha256": "68b0f472b1e6a3c17231caf1884606a968e32bff4e96a1aa00d39123d3b34114",
+  "size_bytes": 2902699,
+  "tv_version_code": 98,
+  "tv_version_name": "2.87-TV",
+  "tv_notes": "• Primeira abertura sem erros de tempo esgotado na TV (carrega com calma e mostra o progresso)\n• Cadastro e login por controle mais fáceis (foco em todos os botões, senha sem falso aviso)\n• Correções de sessão, listas e desempenho no celular e na TV\n• Correções e melhorias gerais",
+  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.87/miranha-tv.apk",
+  "tv_apk_sha256": "15820747a4718e4e8938d756861a63f7b304c15881ca7cf3c4f04bf40c01d08e",
+  "tv_size_bytes": 2911827
 }
