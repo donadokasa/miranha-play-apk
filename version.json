@@ -1,9 +1,9 @@
 {
-  "version_code": 100,
-  "version_name": "2.89",
-  "notes": "• Correção: o app da TV não fecha mais ao abrir na tela inicial\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.89/miranha.apk",
-  "apk_md5": "1dc33cd3f0dca83c8f3c87da7e2e6e767dfa283c60b5e49393575657a1c36494",
+  "version_code": 101,
+  "version_name": "2.90",
+  "notes": "• Correção: o app da TV não fecha mais ao abrir a Home (erro de foco do controle remoto)\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.90/miranha.apk",
+  "apk_md5": "0df25ede618963afa7d242791a2bba404e899823ea81802c70eafe99ce083223",
   "history": [
     {
       "version_code": 4,
@@ -469,14 +469,19 @@
       "version_code": 100,
       "version_name": "2.89",
       "notes": "• Correção: o app da TV não fecha mais ao abrir na tela inicial\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 101,
+      "version_name": "2.90",
+      "notes": "• Correção: o app da TV não fecha mais ao abrir a Home (erro de foco do controle remoto)\n• Correções e melhorias gerais"
     }
   ],
-  "apk_sha256": "1dc33cd3f0dca83c8f3c87da7e2e6e767dfa283c60b5e49393575657a1c36494",
-  "size_bytes": 2905383,
-  "tv_version_code": 100,
-  "tv_version_name": "2.89-TV",
-  "tv_notes": "• Correção: o app da TV não fecha mais ao abrir na tela inicial\n• Correções e melhorias gerais",
-  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.89/miranha-tv.apk",
-  "tv_apk_sha256": "567a83614854f5c2c150dc56e5708eab1306ab2ec570fdc3eb3ce440f9ba9470",
-  "tv_size_bytes": 2914175
+  "apk_sha256": "0df25ede618963afa7d242791a2bba404e899823ea81802c70eafe99ce083223",
+  "size_bytes": 2905523,
+  "tv_version_code": 101,
+  "tv_version_name": "2.90-TV",
+  "tv_notes": "• Correção: o app da TV não fecha mais ao abrir a Home (erro de foco do controle remoto)\n• Correções e melhorias gerais",
+  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.90/miranha-tv.apk",
+  "tv_apk_sha256": "4ac2f990f790ef445a85d60b428d18045969ece4211d04e03fd86fff9e312f79",
+  "tv_size_bytes": 2914299
 }
