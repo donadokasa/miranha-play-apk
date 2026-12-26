@@ -1,9 +1,9 @@
 {
-  "version_code": 102,
-  "version_name": "2.91",
-  "notes": "• Correção: tela inicial sem erro falso durante o carregamento (feedback visual o tempo todo)\n• Novo: skeleton ao abrir Filmes/Séries/Anime e ao filtrar por gênero/categoria\n• Correção: card do perfil sem corte na TV\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.91/miranha.apk",
-  "apk_md5": "6588b539065f1db71149564790573a1051f27232b6ed593d67fe459f62ab40db",
+  "version_code": 103,
+  "version_name": "2.92",
+  "notes": "• Correção: cards e bordas sem corte na TV (margens de overscan), item Perfil sempre visível\n• Correção: controles do player somem sozinhos; Voltar fecha o menu, esconde os controles e só então sai\n• Correção: Home não pisca mais ao voltar do player e reprodução sem pulinhos\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.92/miranha.apk",
+  "apk_md5": "84e2b59e280700c618e106fd5d67f1d10dc2bdc7df18688e9e4c18393dd716ce",
   "history": [
     {
       "version_code": 4,
@@ -479,14 +479,19 @@
       "version_code": 102,
       "version_name": "2.91",
       "notes": "• Correção: tela inicial sem erro falso durante o carregamento (feedback visual o tempo todo)\n• Novo: skeleton ao abrir Filmes/Séries/Anime e ao filtrar por gênero/categoria\n• Correção: card do perfil sem corte na TV\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 103,
+      "version_name": "2.92",
+      "notes": "• Correção: cards e bordas sem corte na TV (margens de overscan), item Perfil sempre visível\n• Correção: controles do player somem sozinhos; Voltar fecha o menu, esconde os controles e só então sai\n• Correção: Home não pisca mais ao voltar do player e reprodução sem pulinhos\n• Correções e melhorias gerais"
     }
   ],
-  "apk_sha256": "6588b539065f1db71149564790573a1051f27232b6ed593d67fe459f62ab40db",
-  "size_bytes": 2907499,
-  "tv_version_code": 102,
-  "tv_version_name": "2.91-TV",
-  "tv_notes": "• Correção: tela inicial sem erro falso durante o carregamento (feedback visual o tempo todo)\n• Novo: skeleton ao abrir Filmes/Séries/Anime e ao filtrar por gênero/categoria\n• Correção: card do perfil sem corte na TV\n• Correções e melhorias gerais",
-  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.91/miranha-tv.apk",
-  "tv_apk_sha256": "1f3c6716fade8e0d04b74271ea3ac17ea9750179789893cc49ab56be124de97b",
-  "tv_size_bytes": 2916187
+  "apk_sha256": "84e2b59e280700c618e106fd5d67f1d10dc2bdc7df18688e9e4c18393dd716ce",
+  "size_bytes": 2908727,
+  "tv_version_code": 103,
+  "tv_version_name": "2.92-TV",
+  "tv_notes": "• Correção: cards e bordas sem corte na TV (margens de overscan), item Perfil sempre visível\n• Correção: controles do player somem sozinhos; Voltar fecha o menu, esconde os controles e só então sai\n• Correção: Home não pisca mais ao voltar do player e reprodução sem pulinhos\n• Correções e melhorias gerais",
+  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.92/miranha-tv.apk",
+  "tv_apk_sha256": "8127a0d91d580d3d79b29b80308235427c29f573c53a22b4a205445b1428e677",
+  "tv_size_bytes": 2917699
 }
