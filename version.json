@@ -1,9 +1,9 @@
 {
-  "version_code": 101,
-  "version_name": "2.90",
-  "notes": "• Correção: o app da TV não fecha mais ao abrir a Home (erro de foco do controle remoto)\n• Correções e melhorias gerais",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.90/miranha.apk",
-  "apk_md5": "0df25ede618963afa7d242791a2bba404e899823ea81802c70eafe99ce083223",
+  "version_code": 102,
+  "version_name": "2.91",
+  "notes": "• Correção: tela inicial sem erro falso durante o carregamento (feedback visual o tempo todo)\n• Novo: skeleton ao abrir Filmes/Séries/Anime e ao filtrar por gênero/categoria\n• Correção: card do perfil sem corte na TV\n• Correções e melhorias gerais",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.91/miranha.apk",
+  "apk_md5": "6588b539065f1db71149564790573a1051f27232b6ed593d67fe459f62ab40db",
   "history": [
     {
       "version_code": 4,
@@ -474,14 +474,19 @@
       "version_code": 101,
       "version_name": "2.90",
       "notes": "• Correção: o app da TV não fecha mais ao abrir a Home (erro de foco do controle remoto)\n• Correções e melhorias gerais"
+    },
+    {
+      "version_code": 102,
+      "version_name": "2.91",
+      "notes": "• Correção: tela inicial sem erro falso durante o carregamento (feedback visual o tempo todo)\n• Novo: skeleton ao abrir Filmes/Séries/Anime e ao filtrar por gênero/categoria\n• Correção: card do perfil sem corte na TV\n• Correções e melhorias gerais"
     }
   ],
-  "apk_sha256": "0df25ede618963afa7d242791a2bba404e899823ea81802c70eafe99ce083223",
-  "size_bytes": 2905523,
-  "tv_version_code": 101,
-  "tv_version_name": "2.90-TV",
-  "tv_notes": "• Correção: o app da TV não fecha mais ao abrir a Home (erro de foco do controle remoto)\n• Correções e melhorias gerais",
-  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.90/miranha-tv.apk",
-  "tv_apk_sha256": "4ac2f990f790ef445a85d60b428d18045969ece4211d04e03fd86fff9e312f79",
-  "tv_size_bytes": 2914299
+  "apk_sha256": "6588b539065f1db71149564790573a1051f27232b6ed593d67fe459f62ab40db",
+  "size_bytes": 2907499,
+  "tv_version_code": 102,
+  "tv_version_name": "2.91-TV",
+  "tv_notes": "• Correção: tela inicial sem erro falso durante o carregamento (feedback visual o tempo todo)\n• Novo: skeleton ao abrir Filmes/Séries/Anime e ao filtrar por gênero/categoria\n• Correção: card do perfil sem corte na TV\n• Correções e melhorias gerais",
+  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.91/miranha-tv.apk",
+  "tv_apk_sha256": "1f3c6716fade8e0d04b74271ea3ac17ea9750179789893cc49ab56be124de97b",
+  "tv_size_bytes": 2916187
 }
