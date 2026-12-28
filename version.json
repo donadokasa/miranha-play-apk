@@ -1,9 +1,9 @@
 {
-  "version_code": 105,
-  "version_name": "2.94",
-  "notes": "• Servidor temporário no Termux enquanto a Lovable está fora — o app se conecta sozinho pela URL da reserva\n• Novo: APK Painel do administrador (miranha-painel.apk)\n• Correção: abertura já usa a URL atual do servidor (sem erro 502 na primeira vez)\n• Atualizações in-app continuam pelo GitHub",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.94/miranha.apk",
-  "apk_md5": "9025f5617ee11d7da98a1bafde15f16d8416badebdd9c23fffc9b2992d4af3e3",
+  "version_code": 106,
+  "version_name": "2.95",
+  "notes": "• Ponte Termux: abertura busca a URL atual do servidor na reserva (sem erro 502 de primeira vez)\n• Servidor temporário no Termux enquanto a Lovable está fora\n• Atualizações in-app continuam pelo GitHub",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.95/miranha.apk",
+  "apk_md5": "a3997285bfc611bb0ad7c0c5e0f2c0d87a04165c93cb750a67bb90abb80bc01c",
   "history": [
     {
       "version_code": 4,
@@ -494,15 +494,20 @@
       "version_code": 105,
       "version_name": "2.94",
       "notes": "• Servidor temporário no Termux enquanto a Lovable está fora — o app se conecta sozinho pela URL da reserva\n• Novo: APK Painel do administrador (miranha-painel.apk)\n• Correção: abertura já usa a URL atual do servidor (sem erro 502 na primeira vez)\n• Atualizações in-app continuam pelo GitHub"
+    },
+    {
+      "version_code": 106,
+      "version_name": "2.95",
+      "notes": "• Ponte Termux: abertura busca a URL atual do servidor na reserva (sem erro 502 de primeira vez)\n• Servidor temporário no Termux enquanto a Lovable está fora\n• Atualizações in-app continuam pelo GitHub"
     }
   ],
-  "apk_sha256": "9025f5617ee11d7da98a1bafde15f16d8416badebdd9c23fffc9b2992d4af3e3",
-  "size_bytes": 2908911,
-  "tv_version_code": 105,
-  "tv_version_name": "2.94-TV",
-  "tv_notes": "• Servidor temporário no Termux enquanto a Lovable está fora — o app se conecta sozinho pela URL da reserva\n• Novo: APK Painel do administrador (miranha-painel.apk)\n• Correção: abertura já usa a URL atual do servidor (sem erro 502 na primeira vez)\n• Atualizações in-app continuam pelo GitHub",
-  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.94/miranha-tv.apk",
-  "tv_apk_sha256": "85a59bf9af4bc83ceb57a270a7541e412107789014040b5ae6228b9c963aca13",
-  "tv_size_bytes": 2918035,
+  "apk_sha256": "a3997285bfc611bb0ad7c0c5e0f2c0d87a04165c93cb750a67bb90abb80bc01c",
+  "size_bytes": 2909051,
+  "tv_version_code": 106,
+  "tv_version_name": "2.95-TV",
+  "tv_notes": "• Ponte Termux: abertura busca a URL atual do servidor na reserva (sem erro 502 de primeira vez)\n• Servidor temporário no Termux enquanto a Lovable está fora\n• Atualizações in-app continuam pelo GitHub",
+  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.95/miranha-tv.apk",
+  "tv_apk_sha256": "637b396541dfea535820e6ba9a7dd124e400b4bb6ea982f3f35a41e4eb736380",
+  "tv_size_bytes": 2918199,
   "api_base_url": "https://6f4b7ec3888377.app.lhr.life"
 }
