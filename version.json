@@ -1,9 +1,9 @@
 {
-  "version_code": 106,
-  "version_name": "2.95",
-  "notes": "• Ponte Termux: abertura busca a URL atual do servidor na reserva (sem erro 502 de primeira vez)\n• Servidor temporário no Termux enquanto a Lovable está fora\n• Atualizações in-app continuam pelo GitHub",
-  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.95/miranha.apk",
-  "apk_md5": "a3997285bfc611bb0ad7c0c5e0f2c0d87a04165c93cb750a67bb90abb80bc01c",
+  "version_code": 107,
+  "version_name": "2.96",
+  "notes": "• Novo: aba Perfil na barra inferior (todas as configurações de volta)\n• Beta: aba Canais ao vivo\n• Painel: gerar/redefinir senha do usuário\n• Servidor temporário no Termux enquanto a Lovable está fora\n• Atualizações in-app continuam pelo GitHub",
+  "apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.96/miranha.apk",
+  "apk_md5": "fea921e004fc479bb0750292d0853777da974780b9368a2ab57a7e3092048c4b",
   "history": [
     {
       "version_code": 4,
@@ -499,15 +499,20 @@
       "version_code": 106,
       "version_name": "2.95",
       "notes": "• Ponte Termux: abertura busca a URL atual do servidor na reserva (sem erro 502 de primeira vez)\n• Servidor temporário no Termux enquanto a Lovable está fora\n• Atualizações in-app continuam pelo GitHub"
+    },
+    {
+      "version_code": 107,
+      "version_name": "2.96",
+      "notes": "• Novo: aba Perfil na barra inferior (todas as configurações de volta)\n• Beta: aba Canais ao vivo\n• Painel: gerar/redefinir senha do usuário\n• Servidor temporário no Termux enquanto a Lovable está fora\n• Atualizações in-app continuam pelo GitHub"
     }
   ],
-  "apk_sha256": "a3997285bfc611bb0ad7c0c5e0f2c0d87a04165c93cb750a67bb90abb80bc01c",
-  "size_bytes": 2909051,
-  "tv_version_code": 106,
-  "tv_version_name": "2.95-TV",
-  "tv_notes": "• Ponte Termux: abertura busca a URL atual do servidor na reserva (sem erro 502 de primeira vez)\n• Servidor temporário no Termux enquanto a Lovable está fora\n• Atualizações in-app continuam pelo GitHub",
-  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.95/miranha-tv.apk",
-  "tv_apk_sha256": "637b396541dfea535820e6ba9a7dd124e400b4bb6ea982f3f35a41e4eb736380",
-  "tv_size_bytes": 2918199,
+  "apk_sha256": "fea921e004fc479bb0750292d0853777da974780b9368a2ab57a7e3092048c4b",
+  "size_bytes": 2909247,
+  "tv_version_code": 107,
+  "tv_version_name": "2.96-TV",
+  "tv_notes": "• Novo: aba Perfil na barra inferior (todas as configurações de volta)\n• Beta: aba Canais ao vivo\n• Painel: gerar/redefinir senha do usuário\n• Servidor temporário no Termux enquanto a Lovable está fora\n• Atualizações in-app continuam pelo GitHub",
+  "tv_apk_url": "https://github.com/donadokasa/miranha-play-apk/releases/download/v2.96/miranha-tv.apk",
+  "tv_apk_sha256": "8bb25213ab7f847c98d6a47bb6c131f6ccc621334664e67803a418c32364390c",
+  "tv_size_bytes": 2918151,
   "api_base_url": "https://41a06d81da9a57.app.lhr.life"
 }
